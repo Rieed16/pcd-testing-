@@ -1,7 +1,7 @@
 {
   "buildCommand": "next build",
   "functions": {
-    "/api/process": {
+    "api/process": {
       "memory": 1024,
       "maxDuration": 30
     }
